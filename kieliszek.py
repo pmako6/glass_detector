@@ -8,7 +8,7 @@ model = YOLO("yolov8n.pt")   # automatycznie pobierze model przy pierwszym uruch
 cap = cv2.VideoCapture(0)
 
 if not cap.isOpened():
-    print("Nie można otworzyć kamery!")
+    print("Jakaś zmiana - nie można otworzyć kamery!")
     exit()
 
 while True:
